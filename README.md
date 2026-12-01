@@ -10,9 +10,10 @@ One `log.param` per dataset combination, as written by MontePython at the start 
 | `Union3_log.param` | Union3 + bao_desi_DR2 + bbn_prior + cosmic_clocks_2016 | **[to be added]** |
 
 Parameters (all combinations): `omega_b` (stored as 100 omega_b), `omega_cdm`, `H0` in [40, 80], `p1` = b in [0, 1.8],
-nuisance `M`; derived `Omega_m`, `q`, `j`, `age`, `rs_d`. The data paths should be configured according to your local
-installation directory. Update the paths in the corresponding
-MontePython parameter files before running the analysis.
+nuisance `M`; derived `Omega_m`, `q`, `j`, `age`, `rs_d`. **Data paths:** Update all data directory paths in the
+MontePython parameter files according to your local
+installation. For example, replace `/path/to/your/data/`
+with the directory containing your observational datasets.
 
 **About the derived `q` and `j` in the raw chains.** In the original runs they come from finite differences of
 `Hubble(z)` inside `classy.pyx` (step dz = 1e-5), which is not accurate enough for `j` (and `s` was therefore not
